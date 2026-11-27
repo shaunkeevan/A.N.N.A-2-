@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — A.N.N.A.</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg-dark: #12100e;
+            --accent: #e86f38;
+            --text-light: #f5f1e8;
+            --text-muted: #c9b8a8;
+            --border: #2a2620;
+            --code-bg: rgba(232, 111, 56, 0.08);
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+            transition: opacity 0.2s ease;
+        }
+
+        a:hover {
+            opacity: 0.8;
+            text-decoration: underline;
+        }
+
+        /* Header */
+        header {
+            border-bottom: 1px solid var(--border);
+            padding: 1.5rem 1rem;
+            background: rgba(18, 16, 14, 0.95);
+        }
+
+        .header-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+            color: var(--accent);
+        }
+
+        .back-link::before {
+            content: "← ";
+        }
+
+        header h1 {
+            font-size: 2rem;
+            font-weight: 700;
+        }
+
+        header .subtitle {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-top: 0.5rem;
+        }
+
+        /* Main Content */
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 3rem 1rem;
+        }
+
+        section {
+            margin-bottom: 3rem;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            color: var(--accent);
+        }
+
+        h3 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+            color: var(--text-light);
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: var(--text-light);
+        }
+
+        ul, ol {
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+            color: var(--text-light);
+        }
+
+        .highlight-box {
+            background-color: rgba(232, 111, 56, 0.1);
+            border-left: 4px solid var(--accent);
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 4px;
+        }
+
+        .highlight-box h3 {
+            margin-top: 0;
+            color: var(--accent);
+        }
+
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .data-table th,
+        .data-table td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .data-table th {
+            background-color: rgba(232, 111, 56, 0.1);
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        .data-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .data-table td {
+            color: var(--text-light);
+        }
+
+        code {
+            background-color: var(--code-bg);
+            padding: 0.25rem 0.5rem;
+            border-radius: 3px;
+            font-family: 'Monaco', 'Courier New', monospace;
+            font-size: 0.9em;
+            color: var(--accent);
+        }
+
+        .contact-info {
+            background-color: rgba(42, 38, 32, 0.6);
+            padding: 1.5rem;
+            border-radius: 6px;
+            margin-top: 1.5rem;
+        }
+
+        .contact-info p {
+            margin-bottom: 0.5rem;
+        }
+
+        .last-updated {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-bottom: 2rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        @media (max-width: 768px) {
+            main {
+                padding: 2rem 1rem;
+            }
+
+            header h1 {
+                font-size: 1.5rem;
+            }
+
+            h2 {
+                font-size: 1.25rem;
+            }
+
+            .data-table {
+                font-size: 0.9rem;
+            }
+
+            .data-table th,
+            .data-table td {
+                padding: 0.75rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <a href="./index.html" class="back-link">Back to A.N.N.A.</a>
+            <h1>Privacy Policy</h1>
+            <div class="subtitle">A.N.N.A. — AI Study & Personal Assistant</div>
+        </div>
+    </header>
+
+    <main>
+        <div class="last-updated">
+            Last updated: November 2026
+        </div>
+
+        <section>
+            <h2>Overview</h2>
+            <p><strong>A.N.N.A. (AI Study & Personal Assistant)</strong> respects your privacy and is committed to protecting your personal data. This Privacy Policy explains what information we collect, how we use it, and your rights regarding your data, with specific attention to <strong>Google API Services User Data Policy</strong> compliance.</p>
+        </section>
+
+        <section>
+            <h2>Google User Data Accessed</h2>
+            <p>A.N.N.A. integrates with Google services to provide you with a seamless experience. When you sign in or authorize our application, we request access to the following Google data scopes:</p>
+
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Scope</th>
+                        <th>Purpose in A.N.N.A.</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><code>openid</code></td>
+                        <td>Secure authentication and session management</td>
+                    </tr>
+                    <tr>
+                        <td><code>email</code></td>
+                        <td>User account identification and communication</td>
+                    </tr>
+                    <tr>
+                        <td><code>profile</code></td>
+                        <td>Display your name and profile information within A.N.N.A.</td>
+                    </tr>
+                    <tr>
+                        <td><code>calendar.events</code> / <code>calendar</code></td>
+                        <td>View, create, update, and delete study/personal schedule events in your Google Calendar</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p><strong>Important:</strong> We <em>never</em> request or use scopes for Gmail, Drive, Contacts, or any other Google services. Only the scopes listed above are accessed.</p>
+        </section>
+
+        <section>
+            <h2>How We Use Your Data</h2>
+
+            <h3>User Authentication & Profile</h3>
+            <p>Your Google profile data (<code>openid</code>, <code>email</code>, <code>profile</code>) is used exclusively to:</p>
+            <ul>
+                <li>Authenticate you securely into A.N.N.A.</li>
+                <li>Identify your user account and remember your preferences</li>
+                <li>Display your name and profile picture in the A.N.N.A. interface</li>
+                <li>Send you service-related notifications (e.g., password resets or account updates) if you opt in</li>
+            </ul>
+
+            <h3>Google Calendar Integration</h3>
+            <p>Your Google Calendar data (<code>calendar.events</code> / <code>calendar</code> scopes) is used to:</p>
+            <ul>
+                <li>Retrieve your calendar events so you can view your schedule within A.N.N.A.</li>
+                <li>Allow you to create, update, and delete study events and personal tasks directly from A.N.N.A.</li>
+                <li>Provide intelligent scheduling suggestions based on your availability</li>
+                <li>Sync study plans and reminders with your personal calendar</li>
+            </ul>
+
+            <h3>AI Chat & Study Features</h3>
+            <p>Your interactions with A.N.N.A.'s AI chat and study tools are used to:</p>
+            <ul>
+                <li>Provide personalized AI-powered responses and study assistance</li>
+                <li>Improve your user experience within A.N.N.A.</li>
+                <li>Generate semantic search results over your uploaded study materials</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Compliance with Google API Services User Data Policy</h2>
+
+            <div class="highlight-box">
+                <h3>Limited Use Commitment</h3>
+                <p>A.N.N.A. complies fully with the <strong>Google API Services User Data Policy</strong>, including the <strong>Limited Use restrictions</strong>. Specifically, we commit to:</p>
+                <ul>
+                    <li><strong>No Data Sales:</strong> We do not sell or share your Google user data with third parties for commercial purposes.</li>
+                    <li><strong>No Advertising Use:</strong> We do not use your Google user data to serve, target, or build profiles for advertising purposes.</li>
+                    <li><strong>No Generalized AI/ML Training:</strong> We do not use your Google user data to train generalized artificial intelligence or machine learning models. Any ML processing is limited strictly to improving your personal experience within A.N.N.A.</li>
+                    <li><strong>Restricted Transfers:</strong> We do not transfer your Google user data to other applications or services without your explicit consent.</li>
+                </ul>
+            </div>
+
+            <p>All use of Google user data is strictly limited to providing the features and services described in this policy.</p>
+        </section>
+
+        <section>
+            <h2>Data Storage & Security</h2>
+
+            <h3>Where Your Data Is Stored</h3>
+            <ul>
+                <li><strong>OAuth Tokens:</strong> Your Google OAuth refresh and access tokens are encrypted and stored securely on A.N.N.A.'s backend server. These tokens are used only to authenticate requests to Google on your behalf.</li>
+                <li><strong>Calendar Metadata:</strong> Basic event information from your Google Calendar (event titles, times, descriptions) may be cached locally within A.N.N.A. to improve performance, but only for the duration you are actively using the application.</li>
+                <li><strong>Chat History:</strong> Your chat interactions with A.N.N.A.'s AI are stored in a secure database associated with your account to maintain conversation context and improve the service over time.</li>
+                <li><strong>Study Materials:</strong> Any PDF files or notes you upload are stored securely on A.N.N.A.'s backend.</li>
+            </ul>
+
+            <h3>Security Measures</h3>
+            <p>We implement industry-standard security practices to protect your data:</p>
+            <ul>
+                <li>Encryption of OAuth tokens and sensitive information at rest and in transit (TLS/HTTPS)</li>
+                <li>Secure authentication mechanisms and session management</li>
+                <li>Regular security audits and vulnerability assessments</li>
+                <li>Restricted access to backend systems on a need-to-know basis</li>
+            </ul>
+
+            <p>However, no method of transmission over the internet or electronic storage is 100% secure. While we strive to protect your data, we cannot guarantee absolute security.</p>
+        </section>
+
+        <section>
+            <h2>Your Data Rights & Access Control</h2>
+
+            <h3>Revoke Access at Any Time</h3>
+            <p>You have full control over what data you share with A.N.N.A. You can revoke access to your Google account at any time by visiting:</p>
+            <p><strong><a href="https://myaccount.google.com/permissions" target="_blank">https://myaccount.google.com/permissions</a></strong></p>
+            <p>Once revoked, A.N.N.A. will no longer be able to access your Google profile or calendar. Any cached data will be purged, though previously downloaded information may persist in your local A.N.N.A. database until you manually delete it.</p>
+
+            <h3>Data Deletion</h3>
+            <p>To delete your A.N.N.A. account and all associated data, please submit a data deletion request using the contact information below. We will remove:</p>
+            <ul>
+                <li>Your user account and profile information</li>
+                <li>Your OAuth tokens and authentication credentials</li>
+                <li>All chat history and study materials</li>
+                <li>Any cached calendar metadata</li>
+            </ul>
+            <p>Data deletion requests are typically processed within 30 days.</p>
+
+            <h3>Access Your Data</h3>
+            <p>You can request a copy of all data A.N.N.A. holds about you at any time. We will provide your data in a machine-readable format.</p>
+        </section>
+
+        <section>
+            <h2>Third-Party Services</h2>
+            <p>A.N.N.A. may use third-party services to operate, including but not limited to:</p>
+            <ul>
+                <li><strong>Google API Services:</strong> Authentication, Calendar integration</li>
+                <li><strong>AI & LLM Providers:</strong> For powering the AI chat feature (data may be sent to third-party LLM services as configured by the app)</li>
+                <li><strong>Cloud Hosting & Databases:</strong> For application backend and data storage</li>
+            </ul>
+            <p>These third parties are contractually bound to maintain the confidentiality and security of your data and are only permitted to use it for the purposes specified in our agreements.</p>
+        </section>
+
+        <section>
+            <h2>Changes to This Privacy Policy</h2>
+            <p>We may update this Privacy Policy from time to time to reflect changes in our practices, technology, legal requirements, or other factors. We will notify you of any material changes by updating the date at the top of this page and, if the changes are significant, by sending you an email notice or displaying a prominent notice in A.N.N.A.</p>
+        </section>
+
+        <section>
+            <h2>Contact Us</h2>
+            <p>If you have questions, concerns, or requests regarding your privacy, data deletion, or this Privacy Policy, please contact us:</p>
+
+            <div class="contact-info">
+                <h3>Data Privacy & Support</h3>
+                <p><strong>Email:</strong> <a href="mailto:privacy@a-n-n-a.dev">privacy@a-n-n-a.dev</a></p>
+                <p><strong>Request Type:</strong> Please include one of the following in your subject line:</p>
+                <ul>
+                    <li>"Data Deletion Request"</li>
+                    <li>"Data Access Request"</li>
+                    <li>"Privacy Concern"</li>
+                    <li>"General Inquiry"</li>
+                </ul>
+                <p>We will respond to your request within 30 days.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Acknowledgment</h2>
+            <p>By using A.N.N.A. and authorizing access to your Google account, you acknowledge that you have read and agree to this Privacy Policy and our collection and use of your data as described herein, including compliance with the Google API Services User Data Policy.</p>
+
+            <p style="margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--border); color: var(--text-muted);">
+                <a href="./index.html">← Back to A.N.N.A.</a>
+            </p>
+        </section>
+    </main>
+</body>
+</html>
